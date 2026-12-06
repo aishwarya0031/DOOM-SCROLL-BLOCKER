@@ -23,7 +23,7 @@ async function analyzeContent() {
     let pageText = document.title + " " + document.body.innerText.substring(0, 1000); 
 
     try {
-        const response = await fetch("http://127.0.0.1:5000/analyze", {
+        const response = await fetch("https://focus-shield-api.onrender.com/analyze", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ page_text: pageText })
